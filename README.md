@@ -1,5 +1,5 @@
 Hello, I’m Elaheh 👋
-HR Business Partner | People Operations
+People Partner and Recruiter
 
 I am an HR professional based in Saronno (near Milan), with an interest in helping organisations create effective people processes, support managers and improve the employee experience.
 
